@@ -352,7 +352,9 @@ function setLanguage(lang) {
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-i]").forEach(element => {
     const key = element.dataset.i;
-    if (words[key]) element.textContent = words[key];
+    if (words[key] !== undefined) {
+  element.textContent = words[key];
+}
   });
   language.value = lang;
   localStorage.setItem("xezen-language", lang);
