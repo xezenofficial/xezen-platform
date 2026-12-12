@@ -308,7 +308,7 @@ hackerTitle:"ჰაკერების სამყარო",
   aboutTitle: "XEZEN-ის შესახებ",
   aboutText: "XEZEN არის საგანმანათლებლო პლატფორმა ციფრული უსაფრთხოების ცოდნის გასაუმჯობესებლად."
 },
-
+};
 const language = document.getElementById("language");
 
 function setLanguage(lang) {
