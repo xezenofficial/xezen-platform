@@ -184,14 +184,13 @@
 </div>
 </section>
   <section id="news">
-    <h2 class="section-title">Cyber News</h2>
+   <h2 class="section-title" data-i="newsTitle">Cyber News</h2>
     <div class="cards">
       <article class="card">
         <h3 data-i="news1">Kibertəhlükəsizlik xəbərləri</h3>
         <p data-i="news1p">Kiberdünya ilə bağlı yeniliklər və təhlükəsizlik məlumatları.</p>
       </article>
-      <article class="card">
-        <h3 id="hacker">Hacker World</h3>
+      <article class="card"><h3 id="hacker" data-i="hackerTitle">Hacker World</h3>
         <p data-i="hackerp">Hakerlik tarixi, məşhur hadisələr və etik hakerlik haqqında məlumatlar.</p>
       </article>
       <article class="card">
@@ -238,6 +237,8 @@ const translations = {
     start:"Öyrənməyə başla",
     news1:"Kibertəhlükəsizlik xəbərləri",
     news1p:"Kiberdünya ilə bağlı yeniliklər və təhlükəsizlik məlumatları.",
+    newsTitle:"Cyber News",
+hackerTitle:"Hacker World",
     hackerp:"Hakerlik tarixi, məşhur hadisələr və etik hakerlik haqqında məlumatlar.",
     protectp:"Şəxsi məlumatlarını, hesablarını və cihazlarını qorumağı öyrən.",
     ethicalp:"Yalnız icazəli sistemlərdə təhlükəsizlik yoxlamalarının əsasları.",
@@ -255,6 +256,8 @@ const translations = {
     start:"Start Learning",
     news1:"Cybersecurity News",
     news1p:"Updates and security information from the cyber world.",
+    newsTitle:"Cyber News",
+hackerTitle:"Hacker World",
     hackerp:"Learn about hacker history, famous incidents and ethical hacking.",
     protectp:"Learn to protect your personal data, accounts and devices.",
     ethicalp:"Security testing fundamentals on systems you are authorized to test.",
@@ -272,6 +275,8 @@ const translations = {
     start:"Начать обучение",
     news1:"Новости кибербезопасности",
     news1p:"Новости и информация о безопасности цифрового мира.",
+    newsTitle:"Киберновости",
+hackerTitle:"Мир хакеров",
     hackerp:"История хакеров, известные инциденты и этичный хакинг.",
     protectp:"Научись защищать личные данные, аккаунты и устройства.",
     ethicalp:"Основы проверки безопасности систем с разрешения владельца.",
@@ -292,6 +297,8 @@ const translations = {
   start: "სწავლის დაწყება",
   news1: "კიბერუსაფრთხოების სიახლეები",
   news1p: "ციფრული სამყაროს სიახლეები და უსაფრთხოების ინფორმაცია.",
+   newsTitle:"კიბერ სიახლეები",
+hackerTitle:"ჰაკერების სამყარო",
   hackerp: "ჰაკერების ისტორია, ცნობილი შემთხვევები და ეთიკური ჰაკინგი.",
   protectp: "ისწავლე პირადი მონაცემების, ანგარიშებისა და მოწყობილობების დაცვა.",
   ethicalp: "უსაფრთხოების შემოწმების საფუძვლები მხოლოდ ნებართვით.",
