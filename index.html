@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="XEZEN — Security & Technology. Learn, protect and evolve.">
+  <title>XEZEN | Security & Technology</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: #070b14;
+      color: #f2f6ff;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(7,11,20,.95);
+      border-bottom: 1px solid #172b45;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    .logo {
+      color: #28bfff;
+      font-size: 27px;
+      font-weight: 900;
+      letter-spacing: 3px;
+    }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; }
+    nav a {
+      color: #d5e5f7;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    nav a:hover { color: #28bfff; }
+    select {
+      background: #101d30;
+      color: white;
+      border: 1px solid #28bfff;
+      padding: 9px;
+      border-radius: 7px;
+    }
+    .hero {
+      min-height: 480px;
+      padding: 110px 8%;
+      text-align: center;
+      background: radial-gradient(ellipse at center, #102b49 0%, #070b14 70%);
+    }
+    .hero h1 {
+      font-size: clamp(42px, 8vw, 76px);
+      letter-spacing: 5px;
+      color: #28bfff;
+      text-shadow: 0 0 25px #087fc5;
+    }
+    .hero h2 { font-size: 25px; margin: 12px 0; }
+    .hero p { color: #a9bed5; max-width: 650px; margin: 15px auto; }
+    .tagline {
+      color: #28bfff;
+      letter-spacing: 5px;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 13px 27px;
+      background: #078ed0;
+      color: white;
+      text-decoration: none;
+      border-radius: 7px;
+      font-weight: bold;
+    }
+    .btn:hover { background: #20baff; }
+    section { padding: 65px 7%; }
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+      color: #28bfff;
+      margin-bottom: 35px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: #0d1726;
+      border: 1px solid #183653;
+      border-radius: 12px;
+      padding: 25px;
+      transition: .25s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #28bfff;
+      box-shadow: 0 0 20px #087fc533;
+    }
+    .card h3 { color: #28bfff; margin-bottom: 12px; }
+    .card p { color: #afc0d4; font-size: 14px; }
+    .about {
+      text-align: center;
+      background: #0a1220;
+    }
+    .about p {
+      max-width: 750px;
+      margin: auto;
+      color: #b8c8d9;
+    }
+    footer {
+      padding: 28px;
+      text-align: center;
+      color: #8299b2;
+      border-top: 1px solid #183653;
+      font-size: 13px;
+    }
+    @media(max-width:600px) {
+      header { justify-content: center; }
+      nav { justify-content: center; }
+      .hero { padding: 80px 6%; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">XEZEN</div>
+  <nav>
+    <a href="#home" data-i="home">Ana səhifə</a>
+    <a href="#news" data-i="news">Cyber News</a>
+    <a href="#protection" data-i="protection">Qorunma</a>
+    <a href="#academy" data-i="academy">Academy</a>
+    <a href="#about" data-i="about">Haqqımızda</a>
+  </nav>
+  <select id="language" aria-label="Language">
+    <option value="az">AZ</option>
+    <option value="en">EN</option>
+    <option value="ru">RU</option>
+    <option value="ka">KA</option>
+  </select>
+</header>
+
+<main>
+  <div class="hero" id="home">
+    <h1>XEZEN</h1>
+    <h2 data-i="heroTitle">Security & Technology</h2>
+    <p data-i="heroText">Rəqəmsal dünyanı öyrən, özünü qoru və texnologiya ilə inkişaf et.</p>
+    <div class="tagline">LEARN • PROTECT • EVOLVE</div>
+    <a class="btn" href="#academy" data-i="start">Öyrənməyə başla</a>
+  </div>
+
+  <section id="news">
+    <h2 class="section-title">Cyber News</h2>
+    <div class="cards">
+      <article class="card">
+        <h3 data-i="news1">Kibertəhlükəsizlik xəbərləri</h3>
+        <p data-i="news1p">Kiberdünya ilə bağlı yeniliklər və təhlükəsizlik məlumatları.</p>
+      </article>
+      <article class="card">
+        <h3>Hacker World</h3>
+        <p data-i="hackerp">Hakerlik tarixi, məşhur hadisələr və etik hakerlik haqqında məlumatlar.</p>
+      </article>
+      <article class="card">
+        <h3>Cyber Protection</h3>
+        <p data-i="protectp">Şəxsi məlumatlarını, hesablarını və cihazlarını qorumağı öyrən.</p>
+      </article>
+      <article class="card">
+        <h3>Ethical Hacking</h3>
+        <p data-i="ethicalp">Yalnız icazəli sistemlərdə təhlükəsizlik yoxlamalarının əsasları.</p>
+      </article>
+      <article class="card" id="academy">
+        <h3>XEZEN Academy</h3>
+        <p data-i="academyp">Addım-addım dərslər, biliklər və praktiki tapşırıqlar.</p>
+      </article>
+      <article class="card">
+        <h3>Cyber Lab</h3>
+        <p data-i="labp">Təhlükəsiz və təcrid olunmuş mühitdə praktiki öyrənmə.</p>
+      </article>
+      <article class="card">
+        <h3>XEZEN Community</h3>
+        <p data-i="communityp">Bilik paylaşımı və kibertəhlükəsizlik müzakirələri.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-title" data-i="aboutTitle">XEZEN haqqında</h2>
+    <p data-i="aboutText">XEZEN insanların rəqəmsal təhlükəsizlik biliklərini artırmaq, texnologiyanı öyrətmək və məsuliyyətli kibertəhlükəsizlik mədəniyyətini inkişaf etdirmək üçün yaradılan təhsil platformasıdır.</p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 XEZEN — Security & Technology</p>
+  <p>LEARN • PROTECT • EVOLVE</p>
+</footer>
+
+<script>
+const translations = {
+  az: {
+    home:"Ana səhifə", news:"Cyber News", protection:"Qorunma",
+    academy:"Academy", about:"Haqqımızda",
+    heroTitle:"Security & Technology",
+    heroText:"Rəqəmsal dünyanı öyrən, özünü qoru və texnologiya ilə inkişaf et.",
+    start:"Öyrənməyə başla",
+    news1:"Kibertəhlükəsizlik xəbərləri",
+    news1p:"Kiberdünya ilə bağlı yeniliklər və təhlükəsizlik məlumatları.",
+    hackerp:"Hakerlik tarixi, məşhur hadisələr və etik hakerlik haqqında məlumatlar.",
+    protectp:"Şəxsi məlumatlarını, hesablarını və cihazlarını qorumağı öyrən.",
+    ethicalp:"Yalnız icazəli sistemlərdə təhlükəsizlik yoxlamalarının əsasları.",
+    academyp:"Addım-addım dərslər, biliklər və praktiki tapşırıqlar.",
+    labp:"Təhlükəsiz və təcrid olunmuş mühitdə praktiki öyrənmə.",
+    communityp:"Bilik paylaşımı və kibertəhlükəsizlik müzakirələri.",
+    aboutTitle:"XEZEN haqqında",
+    aboutText:"XEZEN insanların rəqəmsal təhlükəsizlik biliklərini artırmaq, texnologiyanı öyrətmək və məsuliyyətli kibertəhlükəsizlik mədəniyyətini inkişaf etdirmək üçün yaradılan təhsil platformasıdır."
+  },
+  en: {
+    home:"Home", news:"Cyber News", protection:"Protection",
+    academy:"Academy", about:"About",
+    heroTitle:"Security & Technology",
+    heroText:"Learn the digital world, protect yourself and grow with technology.",
+    start:"Start Learning",
+    news1:"Cybersecurity News",
+    news1p:"Updates and security information from the cyber world.",
+    hackerp:"Learn about hacker history, famous incidents and ethical hacking.",
+    protectp:"Learn to protect your personal data, accounts and devices.",
+    ethicalp:"Security testing fundamentals on systems you are authorized to test.",
+    academyp:"Step-by-step lessons, knowledge and practical tasks.",
+    labp:"Hands-on learning in a safe and isolated environment.",
+    communityp:"Knowledge sharing and cybersecurity discussions.",
+    aboutTitle:"About XEZEN",
+    aboutText:"XEZEN is an educational platform created to improve digital safety knowledge and promote responsible cybersecurity."
+  },
+  ru: {
+    home:"Главная", news:"Киберновости", protection:"Защита",
+    academy:"Академия", about:"О нас",
+    heroTitle:"Безопасность и технологии",
+    heroText:"Изучай цифровой мир, защищай себя и развивайся с технологиями.",
+    start:"Начать обучение",
+    news1:"Новости кибербезопасности",
+    news1p:"Новости и информация о безопасности цифрового мира.",
+    hackerp:"История хакеров, известные инциденты и этичный хакинг.",
+    protectp:"Научись защищать личные данные, аккаунты и устройства.",
+    ethicalp:"Основы проверки безопасности систем с разрешения владельца.",
+    academyp:"Пошаговые уроки и практические задания.",
+    labp:"Практическое обучение в безопасной изолированной среде.",
+    communityp:"Обмен знаниями и обсуждения кибербезопасности.",
+    aboutTitle:"О XEZEN",
+    aboutText:"XEZEN — образовательная платформа для развития цифровой безопасности и ответственного отношения к технологиям."
+  },
+  ka: {
+    home:"მთავარი", news:"კიბერ სიახლეები", protection:"დაცვა",
+    academy:"აკადემია", about:"ჩვენ შესახებ",
+    heroTitle:"უსაფრთხოება და ტექნოლოგია",
+    heroText:"შეისწავლე ციფრული სამყარო, დაიცავი თავი და განვითარდი ტექნოლოგიებთან ერთად.",
+    start:"სწავლის დაწყება",
+    news1:"კიბერუსაფრთხოების სიახლეები",
+    news1p:"ციფრული სამყაროს სიახლეები და უსაფრთხოების ინფორმაცია.",
+    hackerp:"ჰაკერების ისტორია, ცნობილი შემთხვევები და ეთიკური ჰაკინგი.",
+    protectp:"ისწავლე პირადი მონაცემების, ანგარიშებისა და მოწყობილობების დაცვა.",
+    ethicalp:"უსაფრთხოების შემოწმების საფუძვლები მხოლოდ ნებართვით.",
+    academyp:"ეტაპობრივი გაკვეთილები და პრაქტიკული დავალებები.",
+    labp:"პრაქტიკული სწავლება უსაფრთხო, იზოლირებულ გარემოში.",
+    communityp:"ცოდნის გაზიარება და კიბერუსაფრთხოების განხილვა.",
+    aboutTitle:"XEZEN-ის შესახებ",
+    aboutText:"XEZEN არის საგანმანათლებლო პლატფორმა ციფრული უსაფრთხოების ცოდნის გასაუმჯობესებლად და პასუხისმგებლიანი კიბერუსაფრთხოების კულტურის გასავითარებლად."
+  }
+};
+
+const language = document.getElementById("language");
+
+function setLanguage(lang) {
+  const words = translations[lang] || translations.az;
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-i]").forEach(element => {
+    const key = element.dataset.i;
+    if (words[key]) element.textContent = words[key];
+  });
+  language.value = lang;
+  localStorage.setItem("xezen-language", lang);
+}
+
+language.addEventListener("change", event => setLanguage(event.target.value));
+setLanguage(localStorage.getItem("xezen-language") || "az");
+</script>
+
+</body>
+</html>
