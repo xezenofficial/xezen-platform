@@ -193,11 +193,14 @@
 
   <div class="cards">
 
-    <article class="card">
+   <article class="card" onclick="openLesson('knowledge')">
       <h3 data-i="knowledgeCardTitle">Cyber Knowledge</h3>
       <p data-i="knowledgeCardText">
         Learn about cybersecurity, digital threats and safe technology use.
       </p>
+     <button class="btn" onclick="openLesson('knowledge')">
+  Learn More
+</button>
     </article>
 
     <article class="card">
@@ -408,9 +411,12 @@ fraudText:"ისწავლე ონლაინ თაღლითობი�
 };
 const language = document.getElementById("language");
 
+function openLesson(topic) {
+  alert("Dərs bölməsi hazırlanır: " + topic);
+}
+
 function setLanguage(lang) {
   const words = translations[lang] || translations.az;
-
   document.documentElement.lang = lang;
 
   document.querySelectorAll("[data-i]").forEach(element => {
