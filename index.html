@@ -161,8 +161,8 @@
   <h2 class="section-title">Hacker World</h2>
   <div class="cards">
     <article class="card">
-      <h3>White Hat Hackers</h3>
-      <p>İcazəli təhlükəsizlik yoxlamaları aparan etik mütəxəssislər.</p>
+     <h3 data-i="whiteHatTitle">White Hat Hackers</h3>
+<p data-i="whiteHatText">İcazəli təhlükəsizlik yoxlamaları aparan etik mütəxəssislər.</p>
     </article>
     <article class="card">
       <h3>Black Hat Hackers</h3>
@@ -239,8 +239,13 @@ const translations = {
     news1p:"Kiberdünya ilə bağlı yeniliklər və təhlükəsizlik məlumatları.",
     newsTitle:"Cyber News",
     blackHatTitle:"Qara papaqlı hakerlər",
+    blackHatText:"Zərərli məqsədlərlə fəaliyyət göstərən, sistemlərə icazəsiz daxil olmağa çalışan hakerlər haqqında məlumat.",
     greyHatTitle:"Boz papaqlı hakerlər",
+    greyHatText:"Ağ və qara hakerlik arasında fərqli yanaşmaları olan şəxslər. İcazəsiz yoxlamalar da hüquqi problem yarada bilər.",
+    whiteHatTitle:"Ağ papaqlı hakerlər",
+whiteHatText:"İcazəli təhlükəsizlik yoxlamaları aparan etik mütəxəssislər.",
     famousIncidentsTitle:"Məşhur kiber hadisələr",
+    famousIncidentsText:"Tarixdə baş vermiş məşhur kiberhadisələr, onların səbəbləri, nəticələri və müdafiə üsulları.",
     hackerSectionTitle:"Hakerlər dünyası",
 hackerTitle:"Hacker World",
     hackerp:"Hakerlik tarixi, məşhur hadisələr və etik hakerlik haqqında məlumatlar.",
@@ -262,8 +267,13 @@ hackerTitle:"Hacker World",
     news1p:"Updates and security information from the cyber world.",
     newsTitle:"Cyber News",
     blackHatTitle:"Black Hat Hackers",
+    blackHatText:"Information about hackers who act with malicious intent and attempt to access systems without permission.",
     greyHatTitle:"Grey Hat Hackers",
+    greyHatText:"People with approaches between white-hat and black-hat hacking. Unauthorized testing can also create legal problems.",
+    whiteHatTitle:"White Hat Hackers",
+whiteHatText:"Ethical professionals who perform authorized security testing.",
     famousIncidentsTitle:"Famous Cyber Incidents",
+    famousIncidentsText:"Famous cyber incidents throughout history, their causes, consequences and protection methods.",
     hackerSectionTitle:"Hacker World",
 hackerTitle:"Hacker World",
     hackerp:"Learn about hacker history, famous incidents and ethical hacking.",
@@ -285,8 +295,13 @@ hackerTitle:"Hacker World",
     news1p:"Новости и информация о безопасности цифрового мира.",
     newsTitle:"Киберновости",
     blackHatTitle:"Хакеры в чёрных шляпах",
+    blackHatText:"Информация о хакерах, которые действуют со злым умыслом и пытаются получить доступ к системам без разрешения.",
     greyHatTitle:"Хакеры в серых шляпах",
+    greyHatText:"Люди, использующие разные подходы между белым и чёрным хакерством. Несанкционированные проверки также могут привести к юридическим проблемам.",
+    whiteHatTitle:"Белые хакеры",
+whiteHatText:"Этичные специалисты, проводящие проверки безопасности с разрешения владельца.",
     famousIncidentsTitle:"Известные киберинциденты",
+    famousIncidentsText:"Известные киберинциденты в истории, их причины, последствия и методы защиты.",
     hackerSectionTitle:"Мир хакеров",
 hackerTitle:"Мир хакеров",
     hackerp:"История хакеров, известные инциденты и этичный хакинг.",
@@ -311,8 +326,13 @@ hackerTitle:"Мир хакеров",
   news1p: "ციფრული სამყაროს სიახლეები და უსაფრთხოების ინფორმაცია.",
    newsTitle:"კიბერ სიახლეები",
    blackHatTitle:"შავქუდიანი ჰაკერები",
+   blackHatText:"ინფორმაცია ჰაკერებზე, რომლებიც მავნე მიზნებით მოქმედებენ და სისტემებში ნებართვის გარეშე შეღწევას ცდილობენ.",
    greyHatTitle:"რუხქუდიანი ჰაკერები",
+   greyHatText:"ადამიანები, რომლებსაც თეთრ და შავ ჰაკერობას შორის განსხვავებული მიდგომები აქვთ. უნებართვო შემოწმებამ შეიძლება სამართლებრივი პრობლემებიც გამოიწვიოს.",
+   whiteHatTitle:"თეთრქუდიანი ჰაკერები",
+whiteHatText:"ეთიკური სპეციალისტები, რომლებიც უსაფრთხოების შემოწმებას ნებართვით ატარებენ.",
    famousIncidentsTitle:"ცნობილი კიბერინციდენტები",
+   famousIncidentsText:"ისტორიაში მომხდარი ცნობილი კიბერინციდენტები, მათი მიზეზები, შედეგები და დაცვის მეთოდები.",
    hackerSectionTitle:"ჰაკერების სამყარო",
 hackerTitle:"ჰაკერების სამყარო",
   hackerp: "ჰაკერების ისტორია, ცნობილი შემთხვევები და ეთიკური ჰაკინგი.",
@@ -357,29 +377,27 @@ setLanguage(localStorage.getItem("xezen-language") || "az");
 
     <article class="card">
      <h3 data-i="blackHatTitle">Black Hat Hackers</h3>
-      <p>
-        Zərərli məqsədlərlə fəaliyyət göstərən,
-        sistemlərə icazəsiz daxil olmağa çalışan
-        hakerlər haqqında məlumat.
-      </p>
+<p data-i="blackHatText">
+  Zərərli məqsədlərlə fəaliyyət göstərən,
+  sistemlərə icazəsiz daxil olmağa çalışan
+  hakerlər haqqında məlumat.
+</p>
     </article>
 
     <article class="card">
-    <h3 data-i="greyHatTitle">Grey Hat Hackers</h3>
-      <p>
-        Ağ və qara hakerlik arasında fərqli
-        yanaşmaları olan şəxslər. İcazəsiz
-        yoxlamalar da hüquqi problem yarada bilər.
-      </p>
+  <h3 data-i="greyHatTitle">Grey Hat Hackers</h3>
+<p data-i="greyHatText">
+  Ağ və qara hakerlik arasında fərqli yanaşmaları olan şəxslər. İcazəsiz yoxlamalar da hüquqi problem yarada bilər.
+</p>
     </article>
 
     <article class="card">
-    <h3 data-i="famousIncidentsTitle">Famous Cyber Incidents</h3>
-      <p>
-        Tarixdə baş vermiş məşhur kiberhadisələr,
-        onların səbəbləri, nəticələri və
-        müdafiə üsulları.
-      </p>
+   <h3 data-i="famousIncidentsTitle">Famous Cyber Incidents</h3>
+<p data-i="famousIncidentsText">
+  Tarixdə baş vermiş məşhur kiberhadisələr,
+  onların səbəbləri, nəticələri və
+  müdafiə üsulları.
+</p>
     </article>
   </div>
 </section>
