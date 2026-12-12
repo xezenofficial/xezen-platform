@@ -238,6 +238,10 @@ const translations = {
     news1:"Kibertəhlükəsizlik xəbərləri",
     news1p:"Kiberdünya ilə bağlı yeniliklər və təhlükəsizlik məlumatları.",
     newsTitle:"Cyber News",
+    blackHatTitle:"Qara papaqlı hakerlər",
+    greyHatTitle:"Boz papaqlı hakerlər",
+    famousIncidentsTitle:"Məşhur kiber hadisələr",
+    hackerSectionTitle:"Hakerlər dünyası",
 hackerTitle:"Hacker World",
     hackerp:"Hakerlik tarixi, məşhur hadisələr və etik hakerlik haqqında məlumatlar.",
     protectp:"Şəxsi məlumatlarını, hesablarını və cihazlarını qorumağı öyrən.",
@@ -257,6 +261,10 @@ hackerTitle:"Hacker World",
     news1:"Cybersecurity News",
     news1p:"Updates and security information from the cyber world.",
     newsTitle:"Cyber News",
+    blackHatTitle:"Black Hat Hackers",
+    greyHatTitle:"Grey Hat Hackers",
+    famousIncidentsTitle:"Famous Cyber Incidents",
+    hackerSectionTitle:"Hacker World",
 hackerTitle:"Hacker World",
     hackerp:"Learn about hacker history, famous incidents and ethical hacking.",
     protectp:"Learn to protect your personal data, accounts and devices.",
@@ -276,6 +284,10 @@ hackerTitle:"Hacker World",
     news1:"Новости кибербезопасности",
     news1p:"Новости и информация о безопасности цифрового мира.",
     newsTitle:"Киберновости",
+    blackHatTitle:"Хакеры в чёрных шляпах",
+    greyHatTitle:"Хакеры в серых шляпах",
+    famousIncidentsTitle:"Известные киберинциденты",
+    hackerSectionTitle:"Мир хакеров",
 hackerTitle:"Мир хакеров",
     hackerp:"История хакеров, известные инциденты и этичный хакинг.",
     protectp:"Научись защищать личные данные, аккаунты и устройства.",
@@ -298,6 +310,10 @@ hackerTitle:"Мир хакеров",
   news1: "კიბერუსაფრთხოების სიახლეები",
   news1p: "ციფრული სამყაროს სიახლეები და უსაფრთხოების ინფორმაცია.",
    newsTitle:"კიბერ სიახლეები",
+   blackHatTitle:"შავქუდიანი ჰაკერები",
+   greyHatTitle:"რუხქუდიანი ჰაკერები",
+   famousIncidentsTitle:"ცნობილი კიბერინციდენტები",
+   hackerSectionTitle:"ჰაკერების სამყარო",
 hackerTitle:"ჰაკერების სამყარო",
   hackerp: "ჰაკერების ისტორია, ცნობილი შემთხვევები და ეთიკური ჰაკინგი.",
   protectp: "ისწავლე პირადი მონაცემების, ანგარიშებისა და მოწყობილობების დაცვა.",
@@ -327,11 +343,11 @@ setLanguage(localStorage.getItem("xezen-language") || "az");
 </script>
 
 <section id="hacker-world">
-  <h2 class="section-title">HACKER WORLD</h2>
+  <h2 class="section-title" data-i="hackerSectionTitle">HACKER WORLD</h2>
 
   <div class="cards">
     <article class="card">
-      <h3>White Hat Hackers</h3>
+     <h3 data-i="whiteHat">White Hat Hackers</h3>
       <p>
         Etik hakerlər. Sistemlərin təhlükəsizliyini
         sahibinin icazəsi ilə yoxlayır və boşluqları
@@ -340,7 +356,7 @@ setLanguage(localStorage.getItem("xezen-language") || "az");
     </article>
 
     <article class="card">
-      <h3>Black Hat Hackers</h3>
+     <h3 data-i="blackHatTitle">Black Hat Hackers</h3>
       <p>
         Zərərli məqsədlərlə fəaliyyət göstərən,
         sistemlərə icazəsiz daxil olmağa çalışan
@@ -349,7 +365,7 @@ setLanguage(localStorage.getItem("xezen-language") || "az");
     </article>
 
     <article class="card">
-      <h3>Grey Hat Hackers</h3>
+    <h3 data-i="greyHatTitle">Grey Hat Hackers</h3>
       <p>
         Ağ və qara hakerlik arasında fərqli
         yanaşmaları olan şəxslər. İcazəsiz
@@ -358,7 +374,7 @@ setLanguage(localStorage.getItem("xezen-language") || "az");
     </article>
 
     <article class="card">
-      <h3>Famous Cyber Incidents</h3>
+    <h3 data-i="famousIncidentsTitle">Famous Cyber Incidents</h3>
       <p>
         Tarixdə baş vermiş məşhur kiberhadisələr,
         onların səbəbləri, nəticələri və
