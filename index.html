@@ -177,6 +177,11 @@
       <p>Məşhur kibertəhlükəsizlik hadisələri və onların nəticələri.</p>
     </article>
   </div>
+<div id="hackerInfo" class="info-box" style="display:none;">
+  <h2 id="infoTitle"></h2>
+  <p id="infoText"></p>
+  <button onclick="closeHackerInfo()">Bağla</button>
+</div>
 </section>
   <section id="news">
     <h2 class="section-title">Cyber News</h2>
@@ -352,5 +357,38 @@ setLanguage(localStorage.getItem("xezen-language") || "az");
       </p>
     </article>
   </div>
-</section></body>
+</section>
+  <script>
+    const hackerCards = document.querySelectorAll('#hacker article');
+
+const hackerInfo = {
+  "White Hat Hackers": "Ağ papaqlı hakerlər sistemlərin təhlükəsizliyini yoxlayır və boşluqları aradan qaldırmağa kömək edirlər.",
+  "Black Hat Hackers": "Qara papaqlı hakerlər icazəsiz müdaxilə edərək sistemlərə zərər verə bilərlər.",
+  "Grey Hat Hackers": "Boz papaqlı hakerlər etik və qeyri-etik yanaşmalar arasında fəaliyyət göstərə bilərlər.",
+  "Famous Cyber Incidents": "Məşhur kibertəhlükəsizlik hadisələrini, səbəblərini və müdafiə üsullarını öyrənin."
+};
+
+hackerCards.forEach(card => {
+  card.style.cursor = "pointer";
+
+  card.addEventListener("click", () => {
+    const title = card.querySelector("h3").textContent;
+    const info = hackerInfo[title];
+
+    if (info) {
+      document.getElementById("infoTitle").textContent = title;
+      document.getElementById("infoText").textContent = info;
+
+      const box = document.getElementById("hackerInfo");
+      box.style.display = "block";
+      box.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  });
+});
+
+function closeHackerInfo() {
+  document.getElementById("hackerInfo").style.display = "none";
+}
+</script>
+</body>
 </html>
