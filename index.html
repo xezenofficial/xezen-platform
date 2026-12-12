@@ -232,6 +232,17 @@
     <h2 class="section-title" data-i="aboutTitle">XEZEN haqqında</h2>
     <p data-i="aboutText">XEZEN insanların rəqəmsal təhlükəsizlik biliklərini artırmaq, texnologiyanı öyrətmək və məsuliyyətli kibertəhlükəsizlik mədəniyyətini inkişaf etdirmək üçün yaradılan təhsil platformasıdır.</p>
   </section>
+  <section id="lessonPage" style="display:none;">
+  <h2 class="section-title" id="lessonTitle"></h2>
+
+  <div class="card">
+    <p id="lessonText"></p>
+  </div>
+
+  <button class="btn" onclick="document.getElementById('lessonPage').style.display='none';">
+    Geri qayıt
+  </button>
+</section>
 </main>
 
 <footer>
@@ -412,9 +423,25 @@ fraudText:"ისწავლე ონლაინ თაღლითობი�
 const language = document.getElementById("language");
 
 function openLesson(topic) {
-  alert("Dərs bölməsi hazırlanır: " + topic);
-}
+  const lessons = {
+    knowledge: {
+      title: "Kibertəhlükəsizlik nədir?",
+      text: "Kibertəhlükəsizlik kompüterləri, şəbəkələri, proqramları və şəxsi məlumatları rəqəmsal hücumlardan qorumaq üçün tətbiq edilən üsul və texnologiyalardır."
+    }
+  };
 
+  const lesson = lessons[topic];
+
+  if (!lesson) return;
+
+  document.getElementById("lessonTitle").textContent = lesson.title;
+  document.getElementById("lessonText").textContent = lesson.text;
+  document.getElementById("lessonPage").style.display = "block";
+
+  document.getElementById("lessonPage").scrollIntoView({
+    behavior: "smooth"
+  });
+}
 function setLanguage(lang) {
   const words = translations[lang] || translations.az;
   document.documentElement.lang = lang;
