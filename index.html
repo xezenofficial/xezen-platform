@@ -349,16 +349,23 @@ const language = document.getElementById("language");
 
 function setLanguage(lang) {
   const words = translations[lang] || translations.az;
+
   document.documentElement.lang = lang;
+
   document.querySelectorAll("[data-i]").forEach(element => {
-    const key = element.dataset.i;
-    if (words[key] !== undefined) {
-  element.textContent = words[key];
-}
+    const key = element.getAttribute("data-i");
+    if (Object.prototype.hasOwnProperty.call(words, key)) {
+      element.textContent = words[key];
+    }
   });
-  language.value = lang;
+
+  document.getElementById("language").value = lang;
   localStorage.setItem("xezen-language", lang);
 }
+
+document.getElementById("language").addEventListener("change", function() {
+  setLanguage(this.value);
+});
 
 language.addEventListener("change", event => setLanguage(event.target.value));
 setLanguage(localStorage.getItem("xezen-language") || "az");
